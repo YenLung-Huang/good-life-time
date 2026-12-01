@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T07:06:51.346999+08:00",
+  "updated_at": "2026-12-01T19:48:04.950649+08:00",
   "stores": [
     {
       "id": "family",
@@ -997,7 +997,7 @@
         },
         {
           "id": "family-1354685",
-          "name": "Ｑ彈燕麥飯",
+          "name": "Q彈燕麥飯",
           "original_price": 0,
           "friendly_price": 0,
           "discount_percent": 0,
@@ -1644,6 +1644,19 @@
           "store_name": "全家便利商店",
           "address": "",
           "note": "熱量621大卡，本包裝含1份"
+        },
+        {
+          "id": "family-1621262",
+          "name": "無蘿蔔起司馬鈴薯咖哩飯",
+          "original_price": 0,
+          "friendly_price": 0,
+          "discount_percent": 0,
+          "image_url": "https://foodsafety.family.com.tw/product_img/003004.1621262.jpg",
+          "stock": "",
+          "category": "主餐麵食",
+          "store_name": "全家便利商店",
+          "address": "",
+          "note": "熱量553大卡，本包裝含1份"
         },
         {
           "id": "family-0554650",
@@ -3437,7 +3450,7 @@
           "category": "小菜、滷味、湯品",
           "store_name": "全家便利商店",
           "address": "",
-          "note": "熱量122大卡，本包裝含1份"
+          "note": "熱量139.2大卡，本包裝含1份"
         },
         {
           "id": "family-1476798",
@@ -5456,7 +5469,7 @@
         },
         {
           "id": "family-1622309",
-          "name": "二配生摩卡可可滿餡麵包",
+          "name": "生摩卡可可滿餡麵包",
           "original_price": 0,
           "friendly_price": 0,
           "discount_percent": 0,
@@ -20380,7 +20393,7 @@
         },
         {
           "id": "family-1589832",
-          "name": "臻粹雙重巧克力３顆裝",
+          "name": "臻粹雙重巧克力3顆裝",
           "original_price": 0,
           "friendly_price": 0,
           "discount_percent": 0,
@@ -20393,7 +20406,7 @@
         },
         {
           "id": "family-1589846",
-          "name": "臻粹榛子巧克力３顆裝",
+          "name": "臻粹榛子巧克力3顆裝",
           "original_price": 0,
           "friendly_price": 0,
           "discount_percent": 0,
