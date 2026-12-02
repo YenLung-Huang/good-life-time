@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T19:48:04.950649+08:00",
+  "updated_at": "2026-12-02T18:08:03.445745+08:00",
   "stores": [
     {
       "id": "family",
@@ -450,19 +450,6 @@
           "note": "熱量166大卡，本包裝含1份"
         },
         {
-          "id": "family-1582949",
-          "name": "辣炒梅干肉燥飯糰",
-          "original_price": 0,
-          "friendly_price": 0,
-          "discount_percent": 0,
-          "image_url": "https://foodsafety.family.com.tw/product_img/003004.1582949.jpg",
-          "stock": "",
-          "category": "壽司手卷飯糰",
-          "store_name": "全家便利商店",
-          "address": "",
-          "note": "熱量175大卡，本包裝含1份"
-        },
-        {
           "id": "family-1585806",
           "name": "大口日式塔塔醬蝦排飯糰",
           "original_price": 0,
@@ -526,6 +513,19 @@
           "store_name": "全家便利商店",
           "address": "",
           "note": "熱量171大卡，本包裝含1份"
+        },
+        {
+          "id": "family-1622181",
+          "name": "大口法式起司蘑菇雞排飯糰",
+          "original_price": 0,
+          "friendly_price": 0,
+          "discount_percent": 0,
+          "image_url": "https://foodsafety.family.com.tw/product_img/003004.1622181.jpg",
+          "stock": "",
+          "category": "壽司手卷飯糰",
+          "store_name": "全家便利商店",
+          "address": "",
+          "note": "熱量392大卡，本包裝含1份"
         },
         {
           "id": "family-0226225",
@@ -1633,6 +1633,19 @@
           "note": "熱量519大卡，本包裝含1份"
         },
         {
+          "id": "family-1620911",
+          "name": "焗烤起司肉醬筆尖麵",
+          "original_price": 0,
+          "friendly_price": 0,
+          "discount_percent": 0,
+          "image_url": "https://foodsafety.family.com.tw/product_img/003004.1620911.jpg",
+          "stock": "",
+          "category": "主餐麵食",
+          "store_name": "全家便利商店",
+          "address": "",
+          "note": "熱量545大卡，本包裝含1份"
+        },
+        {
           "id": "family-1621258",
           "name": "四種起司焗烤筆尖麵",
           "original_price": 0,
@@ -1956,6 +1969,19 @@
           "store_name": "全家便利商店",
           "address": "",
           "note": "熱量379大卡，本包裝含1份"
+        },
+        {
+          "id": "family-1625543",
+          "name": "松露蕈菇起司蛋貝果堡",
+          "original_price": 0,
+          "friendly_price": 0,
+          "discount_percent": 0,
+          "image_url": "https://foodsafety.family.com.tw/product_img/003004.1625543.jpg",
+          "stock": "",
+          "category": "三明治漢堡",
+          "store_name": "全家便利商店",
+          "address": "",
+          "note": "熱量398大卡，本包裝含1份"
         },
         {
           "id": "family-1625557",
@@ -4571,6 +4597,19 @@
           "note": "熱量238大卡，本包裝含1份"
         },
         {
+          "id": "family-1621921",
+          "name": "芋泥麻糬乳酪蛋糕",
+          "original_price": 0,
+          "friendly_price": 0,
+          "discount_percent": 0,
+          "image_url": "https://foodsafety.family.com.tw/product_img/003004.1621921.jpg",
+          "stock": "",
+          "category": "蛋糕甜品",
+          "store_name": "全家便利商店",
+          "address": "",
+          "note": "熱量233.5大卡，本包裝含1份"
+        },
+        {
           "id": "family-1623246",
           "name": "牛乳吉棒棒",
           "original_price": 0,
@@ -4582,6 +4621,19 @@
           "store_name": "全家便利商店",
           "address": "",
           "note": "熱量294大卡，本包裝含1份"
+        },
+        {
+          "id": "family-1624329",
+          "name": "一配典藏莓果Ｑ堤",
+          "original_price": 0,
+          "friendly_price": 0,
+          "discount_percent": 0,
+          "image_url": "https://foodsafety.family.com.tw/product_img/003004.1624329.jpg",
+          "stock": "",
+          "category": "蛋糕甜品",
+          "store_name": "全家便利商店",
+          "address": "",
+          "note": "熱量199大卡，本包裝含1份"
         },
         {
           "id": "family-1761254",
@@ -7286,6 +7338,32 @@
           "store_name": "全家便利商店",
           "address": "",
           "note": "熱量181大卡，本包裝含1份"
+        },
+        {
+          "id": "family-1594966",
+          "name": "大熱杏仁燕麥飲",
+          "original_price": 0,
+          "friendly_price": 0,
+          "discount_percent": 0,
+          "image_url": "https://foodsafety.family.com.tw/product_img/003004.1594966.jpg",
+          "stock": "",
+          "category": "現做飲料",
+          "store_name": "全家便利商店",
+          "address": "",
+          "note": "熱量280大卡，本包裝含1份"
+        },
+        {
+          "id": "family-1595067",
+          "name": "大熱桂圓薏仁飲",
+          "original_price": 0,
+          "friendly_price": 0,
+          "discount_percent": 0,
+          "image_url": "https://foodsafety.family.com.tw/product_img/003004.1595067.jpg",
+          "stock": "",
+          "category": "現做飲料",
+          "store_name": "全家便利商店",
+          "address": "",
+          "note": "熱量262大卡，本包裝含1份"
         },
         {
           "id": "family-0040322",
@@ -10406,6 +10484,19 @@
           "store_name": "全家便利商店",
           "address": "",
           "note": "熱量266大卡，本包裝含2份"
+        },
+        {
+          "id": "family-1421343",
+          "name": "桂冠營養鮪魚蛋包",
+          "original_price": 0,
+          "friendly_price": 0,
+          "discount_percent": 0,
+          "image_url": "https://foodsafety.family.com.tw/product_img/003004.1421343.jpg",
+          "stock": "",
+          "category": "冷凍食品",
+          "store_name": "全家便利商店",
+          "address": "",
+          "note": "熱量91大卡，本包裝含2份"
         },
         {
           "id": "family-1435744",
