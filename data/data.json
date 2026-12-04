@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T16:09:35.047122+08:00",
+  "updated_at": "2026-12-05T00:59:19.382787+08:00",
   "stores": [
     {
       "id": "family",
@@ -5310,19 +5310,6 @@
           "store_name": "全家便利商店",
           "address": "",
           "note": "熱量458大卡，本包裝含1份"
-        },
-        {
-          "id": "family-1567640",
-          "name": "阿蘇牛乳海鹽軟歐",
-          "original_price": 0,
-          "friendly_price": 0,
-          "discount_percent": 0,
-          "image_url": "https://foodsafety.family.com.tw/product_img/003004.1567640.jpg",
-          "stock": "",
-          "category": "麵包",
-          "store_name": "全家便利商店",
-          "address": "",
-          "note": "熱量307大卡，本包裝含1份"
         },
         {
           "id": "family-1585983",
@@ -16609,19 +16596,6 @@
           "note": "熱量138大卡，本包裝含2份"
         },
         {
-          "id": "family-3311691",
-          "name": "藍山咖啡(6入)",
-          "original_price": 0,
-          "friendly_price": 0,
-          "discount_percent": 0,
-          "image_url": "https://foodsafety.family.com.tw/product_img/003004.3311691.jpg",
-          "stock": "",
-          "category": "一般飲料",
-          "store_name": "全家便利商店",
-          "address": "",
-          "note": "熱量101大卡，本包裝含1份"
-        },
-        {
           "id": "family-3311796",
           "name": "WONDA金的微糖咖啡",
           "original_price": 0,
@@ -16945,19 +16919,6 @@
           "store_name": "全家便利商店",
           "address": "",
           "note": "熱量104.4大卡，本包裝含24份"
-        },
-        {
-          "id": "family-3410025",
-          "name": "義大利聖沛黎洛天然氣泡礦泉水",
-          "original_price": 0,
-          "friendly_price": 0,
-          "discount_percent": 0,
-          "image_url": "https://foodsafety.family.com.tw/product_img/003004.3410025.jpg",
-          "stock": "",
-          "category": "一般飲料",
-          "store_name": "全家便利商店",
-          "address": "",
-          "note": "本產品「營養標示」非強制標示項目"
         },
         {
           "id": "family-3410061",
@@ -23603,19 +23564,6 @@
           "note": "熱量85大卡，本包裝含1份"
         },
         {
-          "id": "family-0001839",
-          "name": "FMC家常寬麵",
-          "original_price": 0,
-          "friendly_price": 0,
-          "discount_percent": 0,
-          "image_url": "https://foodsafety.family.com.tw/product_img/003004.0001839.jpg",
-          "stock": "",
-          "category": "加工食品",
-          "store_name": "全家便利商店",
-          "address": "",
-          "note": "熱量356.8大卡，本包裝含2份"
-        },
-        {
           "id": "family-0008922",
           "name": "味味一品麻辣臭豆腐麵",
           "original_price": 0,
@@ -24485,6 +24433,19 @@
           "store_name": "全家便利商店",
           "address": "",
           "note": "熱量16大卡，本包裝含1份"
+        },
+        {
+          "id": "family-1254805",
+          "name": "美國許氏粉光參無加糖養氣飲",
+          "original_price": 0,
+          "friendly_price": 0,
+          "discount_percent": 0,
+          "image_url": "https://foodsafety.family.com.tw/product_img/003004.1254805.jpg",
+          "stock": "",
+          "category": "加工食品",
+          "store_name": "全家便利商店",
+          "address": "",
+          "note": "熱量4大卡，本包裝含1份"
         },
         {
           "id": "family-1302242",
