@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T16:02:00.769645+08:00",
+  "updated_at": "2026-12-10T06:25:41.995226+08:00",
   "stores": [
     {
       "id": "family",
@@ -4584,6 +4584,19 @@
           "note": "熱量130大卡，本包裝含1份"
         },
         {
+          "id": "family-1621230",
+          "name": "黑森林被窩捲",
+          "original_price": 0,
+          "friendly_price": 0,
+          "discount_percent": 0,
+          "image_url": "https://foodsafety.family.com.tw/product_img/003004.1621230.jpg",
+          "stock": "",
+          "category": "蛋糕甜品",
+          "store_name": "全家便利商店",
+          "address": "",
+          "note": "熱量178.6大卡，本包裝含1份"
+        },
+        {
           "id": "family-1621858",
           "name": "莓莓乳酪慕斯蛋糕",
           "original_price": 0,
@@ -8885,19 +8898,6 @@
           "store_name": "全家便利商店",
           "address": "",
           "note": "熱量226大卡，本包裝含1份"
-        },
-        {
-          "id": "family-1056283",
-          "name": "31BR跳跳糖口味冰淇淋",
-          "original_price": 0,
-          "friendly_price": 0,
-          "discount_percent": 0,
-          "image_url": "https://foodsafety.family.com.tw/product_img/003004.1056283.jpg",
-          "stock": "",
-          "category": "冰品",
-          "store_name": "全家便利商店",
-          "address": "",
-          "note": "熱量198大卡，本包裝含1份"
         },
         {
           "id": "family-1056924",
