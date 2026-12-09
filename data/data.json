@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T06:38:14.144550+08:00",
+  "updated_at": "2026-12-09T16:02:00.769645+08:00",
   "stores": [
     {
       "id": "family",
@@ -516,7 +516,7 @@
         },
         {
           "id": "family-1622977",
-          "name": "一配巴東牛肉飯糰",
+          "name": "巴東牛肉飯糰",
           "original_price": 0,
           "friendly_price": 0,
           "discount_percent": 0,
@@ -1594,6 +1594,19 @@
           "note": "熱量471大卡，本包裝含1份"
         },
         {
+          "id": "family-1620943",
+          "name": "雪花牛辣白醬義大利麵",
+          "original_price": 0,
+          "friendly_price": 0,
+          "discount_percent": 0,
+          "image_url": "https://foodsafety.family.com.tw/product_img/003004.1620943.jpg",
+          "stock": "",
+          "category": "主餐麵食",
+          "store_name": "全家便利商店",
+          "address": "",
+          "note": "熱量598大卡，本包裝含1份"
+        },
+        {
           "id": "family-1621258",
           "name": "四種起司焗烤筆尖麵",
           "original_price": 0,
@@ -1618,6 +1631,19 @@
           "store_name": "全家便利商店",
           "address": "",
           "note": "熱量553大卡，本包裝含1份"
+        },
+        {
+          "id": "family-1623200",
+          "name": "二配果香甘口咖哩雞肉飯",
+          "original_price": 0,
+          "friendly_price": 0,
+          "discount_percent": 0,
+          "image_url": "https://foodsafety.family.com.tw/product_img/003004.1623200.jpg",
+          "stock": "",
+          "category": "主餐麵食",
+          "store_name": "全家便利商店",
+          "address": "",
+          "note": "熱量638大卡，本包裝含1份"
         },
         {
           "id": "family-1623214",
@@ -4598,7 +4624,7 @@
         },
         {
           "id": "family-1624329",
-          "name": "典藏莓果Ｑ堤",
+          "name": "典藏莓果Q堤",
           "original_price": 0,
           "friendly_price": 0,
           "discount_percent": 0,
@@ -5547,7 +5573,7 @@
         },
         {
           "id": "family-1637188",
-          "name": "一配榛果巧克力雙色可頌",
+          "name": "榛果巧克力雙色可頌",
           "original_price": 0,
           "friendly_price": 0,
           "discount_percent": 0,
@@ -8433,7 +8459,7 @@
         },
         {
           "id": "family-1536043",
-          "name": "馬－鮭魚風味魚板棒",
+          "name": "鮭魚風味魚板棒",
           "original_price": 0,
           "friendly_price": 0,
           "discount_percent": 0,
@@ -20741,6 +20767,19 @@
           "store_name": "全家便利商店",
           "address": "",
           "note": "熱量91大卡，本包裝含2份"
+        },
+        {
+          "id": "family-1636596",
+          "name": "日本全家一口醬汁炸豬排風味餅乾",
+          "original_price": 0,
+          "friendly_price": 0,
+          "discount_percent": 0,
+          "image_url": "https://foodsafety.family.com.tw/product_img/003004.1636596.jpg",
+          "stock": "",
+          "category": "點心零食",
+          "store_name": "全家便利商店",
+          "address": "",
+          "note": "熱量237大卡，本包裝含1份"
         },
         {
           "id": "family-1640010",
