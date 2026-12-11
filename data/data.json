@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T18:37:59.739307+08:00",
+  "updated_at": "2026-12-11T11:52:45.679243+08:00",
   "stores": [
     {
       "id": "family",
@@ -1683,19 +1683,6 @@
           "store_name": "全家便利商店",
           "address": "",
           "note": "熱量254大卡，本包裝含1份"
-        },
-        {
-          "id": "family-0672987",
-          "name": "經典雙牛起司堡",
-          "original_price": 0,
-          "friendly_price": 0,
-          "discount_percent": 0,
-          "image_url": "https://foodsafety.family.com.tw/product_img/003004.0672987.jpg",
-          "stock": "",
-          "category": "三明治漢堡",
-          "store_name": "全家便利商店",
-          "address": "",
-          "note": "熱量328大卡，本包裝含1份"
         },
         {
           "id": "family-0791147",
@@ -19105,6 +19092,19 @@
           "note": "熱量49大卡，本包裝含6份"
         },
         {
+          "id": "family-1266086",
+          "name": "軟質起司抹醬",
+          "original_price": 0,
+          "friendly_price": 0,
+          "discount_percent": 0,
+          "image_url": "https://foodsafety.family.com.tw/product_img/003004.1266086.jpg",
+          "stock": "",
+          "category": "點心零食",
+          "store_name": "全家便利商店",
+          "address": "",
+          "note": "熱量22大卡，本包裝含20份"
+        },
+        {
           "id": "family-1269466",
           "name": "長榮嚴選果舖物語米果經濟艙",
           "original_price": 0,
@@ -20793,6 +20793,19 @@
           "store_name": "全家便利商店",
           "address": "",
           "note": "熱量91大卡，本包裝含2份"
+        },
+        {
+          "id": "family-1636582",
+          "name": "日本全家可可風味甜甜圈餅乾",
+          "original_price": 0,
+          "friendly_price": 0,
+          "discount_percent": 0,
+          "image_url": "https://foodsafety.family.com.tw/product_img/003004.1636582.jpg",
+          "stock": "",
+          "category": "點心零食",
+          "store_name": "全家便利商店",
+          "address": "",
+          "note": "熱量365大卡，本包裝含1份"
         },
         {
           "id": "family-1636596",
