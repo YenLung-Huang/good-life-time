@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T11:52:45.679243+08:00",
+  "updated_at": "2026-12-12T04:27:48.594147+08:00",
   "stores": [
     {
       "id": "family",
@@ -14269,19 +14269,6 @@
           "note": "熱量0大卡，本包裝含2份"
         },
         {
-          "id": "family-1484684",
-          "name": "FMC百香果蜂蜜水",
-          "original_price": 0,
-          "friendly_price": 0,
-          "discount_percent": 0,
-          "image_url": "https://foodsafety.family.com.tw/product_img/003004.1484684.jpg",
-          "stock": "",
-          "category": "一般飲料",
-          "store_name": "全家便利商店",
-          "address": "",
-          "note": "熱量131.8大卡，本包裝含1份"
-        },
-        {
           "id": "family-1488288",
           "name": "義美仙草甘茶",
           "original_price": 0,
@@ -15060,19 +15047,6 @@
           "store_name": "全家便利商店",
           "address": "",
           "note": "熱量148大卡，本包裝含1份"
-        },
-        {
-          "id": "family-2920578",
-          "name": "FMC楊枝甘露",
-          "original_price": 0,
-          "friendly_price": 0,
-          "discount_percent": 0,
-          "image_url": "https://foodsafety.family.com.tw/product_img/003004.2920578.jpg",
-          "stock": "",
-          "category": "一般飲料",
-          "store_name": "全家便利商店",
-          "address": "",
-          "note": "熱量157.1大卡，本包裝含1份"
         },
         {
           "id": "family-2920582",
@@ -19417,19 +19391,6 @@
           "note": "熱量154大卡，本包裝含3份"
         },
         {
-          "id": "family-1405325",
-          "name": "保佳適能量飲風味軟糖",
-          "original_price": 0,
-          "friendly_price": 0,
-          "discount_percent": 0,
-          "image_url": "https://foodsafety.family.com.tw/product_img/003004.1405325.jpg",
-          "stock": "",
-          "category": "點心零食",
-          "store_name": "全家便利商店",
-          "address": "",
-          "note": "熱量172大卡，本包裝含1份"
-        },
-        {
           "id": "family-1416855",
           "name": "寶可夢造型餅乾(可可風味)",
           "original_price": 0,
@@ -19547,19 +19508,6 @@
           "note": "熱量152大卡，本包裝含1份"
         },
         {
-          "id": "family-1445096",
-          "name": "草莓夾心起司球",
-          "original_price": 0,
-          "friendly_price": 0,
-          "discount_percent": 0,
-          "image_url": "https://foodsafety.family.com.tw/product_img/003004.1445096.jpg",
-          "stock": "",
-          "category": "點心零食",
-          "store_name": "全家便利商店",
-          "address": "",
-          "note": "熱量21大卡，本包裝含5份"
-        },
-        {
           "id": "family-1445119",
           "name": "草莓蛋糕風味起司",
           "original_price": 0,
@@ -19597,19 +19545,6 @@
           "store_name": "全家便利商店",
           "address": "",
           "note": "熱量175大卡，本包裝含1份"
-        },
-        {
-          "id": "family-1461850",
-          "name": "哈密瓜果乾",
-          "original_price": 0,
-          "friendly_price": 0,
-          "discount_percent": 0,
-          "image_url": "https://foodsafety.family.com.tw/product_img/003004.1461850.jpg",
-          "stock": "",
-          "category": "點心零食",
-          "store_name": "全家便利商店",
-          "address": "",
-          "note": "熱量212大卡，本包裝含1份"
         },
         {
           "id": "family-1462006",
@@ -19898,19 +19833,6 @@
           "note": "熱量114大卡，本包裝含2份"
         },
         {
-          "id": "family-1546686",
-          "name": "泰國Tasto冬蔭功厚切薯片",
-          "original_price": 0,
-          "friendly_price": 0,
-          "discount_percent": 0,
-          "image_url": "https://foodsafety.family.com.tw/product_img/003004.1546686.jpg",
-          "stock": "",
-          "category": "點心零食",
-          "store_name": "全家便利商店",
-          "address": "",
-          "note": "熱量157大卡，本包裝含3份"
-        },
-        {
           "id": "family-1555091",
           "name": "CACAO95%黑巧克力",
           "original_price": 0,
@@ -19963,19 +19885,6 @@
           "note": "熱量220大卡，本包裝含1份"
         },
         {
-          "id": "family-1555287",
-          "name": "77乳加星球巧克力-開心果牛奶",
-          "original_price": 0,
-          "friendly_price": 0,
-          "discount_percent": 0,
-          "image_url": "https://foodsafety.family.com.tw/product_img/003004.1555287.jpg",
-          "stock": "",
-          "category": "點心零食",
-          "store_name": "全家便利商店",
-          "address": "",
-          "note": "熱量174大卡，本包裝含12份"
-        },
-        {
           "id": "family-1555291",
           "name": "比菲多冰糖機能軟糖（綜合水果）",
           "original_price": 0,
@@ -20000,19 +19909,6 @@
           "store_name": "全家便利商店",
           "address": "",
           "note": "熱量224大卡，本包裝含1份"
-        },
-        {
-          "id": "family-1555332",
-          "name": "鹽味檸檬QQ糖",
-          "original_price": 0,
-          "friendly_price": 0,
-          "discount_percent": 0,
-          "image_url": "https://foodsafety.family.com.tw/product_img/003004.1555332.jpg",
-          "stock": "",
-          "category": "點心零食",
-          "store_name": "全家便利商店",
-          "address": "",
-          "note": "熱量94.8大卡，本包裝含2份"
         },
         {
           "id": "family-1555655",
@@ -20275,19 +20171,6 @@
           "note": "熱量84.8大卡，本包裝含5份"
         },
         {
-          "id": "family-1589541",
-          "name": "kyra杜拜進口含餡巧克力",
-          "original_price": 0,
-          "friendly_price": 0,
-          "discount_percent": 0,
-          "image_url": "https://foodsafety.family.com.tw/product_img/003004.1589541.jpg",
-          "stock": "",
-          "category": "點心零食",
-          "store_name": "全家便利商店",
-          "address": "",
-          "note": "熱量113大卡，本包裝含3份"
-        },
-        {
           "id": "family-1589555",
           "name": "杏仁可可球(榴槤風味)",
           "original_price": 0,
@@ -20340,19 +20223,6 @@
           "note": "熱量53.5大卡，本包裝含5份"
         },
         {
-          "id": "family-1589591",
-          "name": "可可慕斯夾心黑巧克力",
-          "original_price": 0,
-          "friendly_price": 0,
-          "discount_percent": 0,
-          "image_url": "https://foodsafety.family.com.tw/product_img/003004.1589591.jpg",
-          "stock": "",
-          "category": "點心零食",
-          "store_name": "全家便利商店",
-          "address": "",
-          "note": "熱量103.1大卡，本包裝含5份"
-        },
-        {
           "id": "family-1589600",
           "name": "可可慕斯夾心牛奶巧克力",
           "original_price": 0,
@@ -20364,19 +20234,6 @@
           "store_name": "全家便利商店",
           "address": "",
           "note": "熱量106.8大卡，本包裝含5份"
-        },
-        {
-          "id": "family-1589614",
-          "name": "鹽味蝴蝶餅牛奶巧克力",
-          "original_price": 0,
-          "friendly_price": 0,
-          "discount_percent": 0,
-          "image_url": "https://foodsafety.family.com.tw/product_img/003004.1589614.jpg",
-          "stock": "",
-          "category": "點心零食",
-          "store_name": "全家便利商店",
-          "address": "",
-          "note": "熱量48.5大卡，本包裝含14份"
         },
         {
           "id": "family-1589632",
@@ -20598,19 +20455,6 @@
           "store_name": "全家便利商店",
           "address": "",
           "note": "熱量185大卡，本包裝含1份"
-        },
-        {
-          "id": "family-1590130",
-          "name": "Meltykiss冬季限定組合",
-          "original_price": 0,
-          "friendly_price": 0,
-          "discount_percent": 0,
-          "image_url": "https://foodsafety.family.com.tw/product_img/003004.1590130.jpg",
-          "stock": "",
-          "category": "點心零食",
-          "store_name": "全家便利商店",
-          "address": "",
-          "note": "熱量25大卡，本包裝含4份"
         },
         {
           "id": "family-1590144",
