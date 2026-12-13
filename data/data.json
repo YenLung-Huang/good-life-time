@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T10:21:31.637105+08:00",
+  "updated_at": "2026-12-14T00:25:03.589127+08:00",
   "stores": [
     {
       "id": "family",
@@ -3453,19 +3453,6 @@
           "note": "熱量137大卡，本包裝含1份"
         },
         {
-          "id": "family-1463989",
-          "name": "糖燻雞腿",
-          "original_price": 0,
-          "friendly_price": 0,
-          "discount_percent": 0,
-          "image_url": "https://foodsafety.family.com.tw/product_img/003004.1463989.jpg",
-          "stock": "",
-          "category": "小菜、滷味、湯品",
-          "store_name": "全家便利商店",
-          "address": "",
-          "note": "熱量139.2大卡，本包裝含1份"
-        },
-        {
           "id": "family-1476798",
           "name": "香菜小香腸",
           "original_price": 0,
@@ -5479,19 +5466,6 @@
           "store_name": "全家便利商店",
           "address": "",
           "note": "熱量383大卡，本包裝含1份"
-        },
-        {
-          "id": "family-1592837",
-          "name": "莓果穀物燕麥餐包",
-          "original_price": 0,
-          "friendly_price": 0,
-          "discount_percent": 0,
-          "image_url": "https://foodsafety.family.com.tw/product_img/003004.1592837.jpg",
-          "stock": "",
-          "category": "麵包",
-          "store_name": "全家便利商店",
-          "address": "",
-          "note": "熱量111大卡，本包裝含3份"
         },
         {
           "id": "family-1592873",
