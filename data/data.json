@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T10:45:31.796031+08:00",
+  "updated_at": "2026-12-16T06:38:45.542313+08:00",
   "stores": [
     {
       "id": "family",
@@ -526,6 +526,32 @@
           "store_name": "全家便利商店",
           "address": "",
           "note": "熱量226大卡，本包裝含1份"
+        },
+        {
+          "id": "family-1636700",
+          "name": "蔥蔥烤雞烤飯糰",
+          "original_price": 0,
+          "friendly_price": 0,
+          "discount_percent": 0,
+          "image_url": "https://foodsafety.family.com.tw/product_img/003004.1636700.jpg",
+          "stock": "",
+          "category": "壽司手卷飯糰",
+          "store_name": "全家便利商店",
+          "address": "",
+          "note": "熱量191大卡，本包裝含1份"
+        },
+        {
+          "id": "family-1636714",
+          "name": "大口濃醇咖哩起司漢堡排飯糰",
+          "original_price": 0,
+          "friendly_price": 0,
+          "discount_percent": 0,
+          "image_url": "https://foodsafety.family.com.tw/product_img/003004.1636714.jpg",
+          "stock": "",
+          "category": "壽司手卷飯糰",
+          "store_name": "全家便利商店",
+          "address": "",
+          "note": "熱量347大卡，本包裝含1份"
         },
         {
           "id": "family-0226225",
@@ -2894,6 +2920,19 @@
           "note": "熱量209大卡，本包裝含1份"
         },
         {
+          "id": "family-1576132",
+          "name": "美國甜心蘋果單入裝(冷藏原果)",
+          "original_price": 0,
+          "friendly_price": 0,
+          "discount_percent": 0,
+          "image_url": "https://foodsafety.family.com.tw/product_img/003004.1576132.jpg",
+          "stock": "",
+          "category": "生鮮蔬果沙拉",
+          "store_name": "全家便利商店",
+          "address": "",
+          "note": "本產品「營養標示」非強制標示項目"
+        },
+        {
           "id": "family-1587735",
           "name": "香菜纖彩握沙拉",
           "original_price": 0,
@@ -4686,6 +4725,19 @@
           "store_name": "全家便利商店",
           "address": "",
           "note": "熱量250大卡，本包裝含1份"
+        },
+        {
+          "id": "family-1637665",
+          "name": "薑鉤盃",
+          "original_price": 0,
+          "friendly_price": 0,
+          "discount_percent": 0,
+          "image_url": "https://foodsafety.family.com.tw/product_img/003004.1637665.jpg",
+          "stock": "",
+          "category": "蛋糕甜品",
+          "store_name": "全家便利商店",
+          "address": "",
+          "note": "熱量300大卡，本包裝含1份"
         },
         {
           "id": "family-1761254",
@@ -14451,6 +14503,32 @@
           "note": "熱量5大卡，本包裝含2份"
         },
         {
+          "id": "family-1544816",
+          "name": "十六茶零咖啡因麥茶",
+          "original_price": 0,
+          "friendly_price": 0,
+          "discount_percent": 0,
+          "image_url": "https://foodsafety.family.com.tw/product_img/003004.1544816.jpg",
+          "stock": "",
+          "category": "一般飲料",
+          "store_name": "全家便利商店",
+          "address": "",
+          "note": "熱量4大卡，本包裝含2份"
+        },
+        {
+          "id": "family-1544820",
+          "name": "伊藤園黑豆茶",
+          "original_price": 0,
+          "friendly_price": 0,
+          "discount_percent": 0,
+          "image_url": "https://foodsafety.family.com.tw/product_img/003004.1544820.jpg",
+          "stock": "",
+          "category": "一般飲料",
+          "store_name": "全家便利商店",
+          "address": "",
+          "note": "熱量0大卡，本包裝含2份"
+        },
+        {
           "id": "family-1547773",
           "name": "PABLO茉窨青檸綠茶",
           "original_price": 0,
@@ -20624,6 +20702,32 @@
           "store_name": "全家便利商店",
           "address": "",
           "note": "熱量476大卡，本包裝含1份"
+        },
+        {
+          "id": "family-1607987",
+          "name": "Pocky抹茶棒",
+          "original_price": 0,
+          "friendly_price": 0,
+          "discount_percent": 0,
+          "image_url": "https://foodsafety.family.com.tw/product_img/003004.1607987.jpg",
+          "stock": "",
+          "category": "點心零食",
+          "store_name": "全家便利商店",
+          "address": "",
+          "note": "熱量140.3大卡，本包裝含1份"
+        },
+        {
+          "id": "family-1607991",
+          "name": "焦糖鹽味可可棒",
+          "original_price": 0,
+          "friendly_price": 0,
+          "discount_percent": 0,
+          "image_url": "https://foodsafety.family.com.tw/product_img/003004.1607991.jpg",
+          "stock": "",
+          "category": "點心零食",
+          "store_name": "全家便利商店",
+          "address": "",
+          "note": "熱量124.5大卡，本包裝含2份"
         },
         {
           "id": "family-1622018",
