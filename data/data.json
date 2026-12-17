@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T15:34:59.091335+08:00",
+  "updated_at": "2026-12-17T22:37:43.313404+08:00",
   "stores": [
     {
       "id": "family",
@@ -1841,19 +1841,6 @@
           "note": "熱量240大卡，本包裝含1份"
         },
         {
-          "id": "family-1521600",
-          "name": "超HOT雞腿堡",
-          "original_price": 0,
-          "friendly_price": 0,
-          "discount_percent": 0,
-          "image_url": "https://foodsafety.family.com.tw/product_img/003004.1521600.jpg",
-          "stock": "",
-          "category": "三明治漢堡",
-          "store_name": "全家便利商店",
-          "address": "",
-          "note": "熱量388大卡，本包裝含1份"
-        },
-        {
           "id": "family-1539500",
           "name": "益活雞力能量堡",
           "original_price": 0,
@@ -3685,19 +3672,6 @@
           "store_name": "全家便利商店",
           "address": "",
           "note": "熱量380大卡，本包裝含1份"
-        },
-        {
-          "id": "family-1555964",
-          "name": "人蔘糯米雞湯",
-          "original_price": 0,
-          "friendly_price": 0,
-          "discount_percent": 0,
-          "image_url": "https://foodsafety.family.com.tw/product_img/003004.1555964.jpg",
-          "stock": "",
-          "category": "小菜、滷味、湯品",
-          "store_name": "全家便利商店",
-          "address": "",
-          "note": "熱量249大卡，本包裝含1份"
         },
         {
           "id": "family-1556651",
@@ -8913,19 +8887,6 @@
           "note": "熱量214大卡，本包裝含1份"
         },
         {
-          "id": "family-0768784",
-          "name": "Niseko海鹽焦糖雪糕",
-          "original_price": 0,
-          "friendly_price": 0,
-          "discount_percent": 0,
-          "image_url": "https://foodsafety.family.com.tw/product_img/003004.0768784.jpg",
-          "stock": "",
-          "category": "冰品",
-          "store_name": "全家便利商店",
-          "address": "",
-          "note": "熱量106.5大卡，本包裝含1份"
-        },
-        {
           "id": "family-0866099",
           "name": "藍莓冰淇淋迷你杯",
           "original_price": 0,
@@ -9368,19 +9329,6 @@
           "note": "熱量66.1大卡，本包裝含1份"
         },
         {
-          "id": "family-1494827",
-          "name": "百吉謎之雪糕2.0",
-          "original_price": 0,
-          "friendly_price": 0,
-          "discount_percent": 0,
-          "image_url": "https://foodsafety.family.com.tw/product_img/003004.1494827.jpg",
-          "stock": "",
-          "category": "冰品",
-          "store_name": "全家便利商店",
-          "address": "",
-          "note": "熱量161.7大卡，本包裝含1份"
-        },
-        {
           "id": "family-1495019",
           "name": "牧場直送4.0玉米牛奶雪糕",
           "original_price": 0,
@@ -9392,19 +9340,6 @@
           "store_name": "全家便利商店",
           "address": "",
           "note": "熱量145.1大卡，本包裝含1份"
-        },
-        {
-          "id": "family-1495041",
-          "name": "百吉X立頓奶茶雪糕",
-          "original_price": 0,
-          "friendly_price": 0,
-          "discount_percent": 0,
-          "image_url": "https://foodsafety.family.com.tw/product_img/003004.1495041.jpg",
-          "stock": "",
-          "category": "冰品",
-          "store_name": "全家便利商店",
-          "address": "",
-          "note": "熱量172.3大卡，本包裝含1份"
         },
         {
           "id": "family-1495055",
@@ -20806,6 +20741,32 @@
           "store_name": "全家便利商店",
           "address": "",
           "note": "熱量63大卡，本包裝含12份"
+        },
+        {
+          "id": "family-1641698",
+          "name": "甘樂神奇汽水Ｍａｒｏｓｈ軟糖",
+          "original_price": 0,
+          "friendly_price": 0,
+          "discount_percent": 0,
+          "image_url": "https://foodsafety.family.com.tw/product_img/003004.1641698.jpg",
+          "stock": "",
+          "category": "點心零食",
+          "store_name": "全家便利商店",
+          "address": "",
+          "note": "熱量156大卡，本包裝含1份"
+        },
+        {
+          "id": "family-1641711",
+          "name": "甘樂無盡鐵板汽水風味軟糖",
+          "original_price": 0,
+          "friendly_price": 0,
+          "discount_percent": 0,
+          "image_url": "https://foodsafety.family.com.tw/product_img/003004.1641711.jpg",
+          "stock": "",
+          "category": "點心零食",
+          "store_name": "全家便利商店",
+          "address": "",
+          "note": "熱量210大卡，本包裝含1份"
         },
         {
           "id": "family-3510019",
