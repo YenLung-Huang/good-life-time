@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T15:53:14.574443+08:00",
+  "updated_at": "2026-12-19T21:51:27.401895+08:00",
   "stores": [
     {
       "id": "family",
@@ -578,19 +578,6 @@
           "store_name": "全家便利商店",
           "address": "",
           "note": "熱量291大卡，本包裝含1份"
-        },
-        {
-          "id": "family-0327233",
-          "name": "鐵板滑蛋炸豬排丼",
-          "original_price": 0,
-          "friendly_price": 0,
-          "discount_percent": 0,
-          "image_url": "https://foodsafety.family.com.tw/product_img/003004.0327233.jpg",
-          "stock": "",
-          "category": "主餐麵食",
-          "store_name": "全家便利商店",
-          "address": "",
-          "note": "熱量693大卡，本包裝含1份"
         },
         {
           "id": "family-0468958",
@@ -2705,19 +2692,6 @@
           "friendly_price": 0,
           "discount_percent": 0,
           "image_url": "https://foodsafety.family.com.tw/product_img/003004.1364650.jpg",
-          "stock": "",
-          "category": "生鮮蔬果沙拉",
-          "store_name": "全家便利商店",
-          "address": "",
-          "note": "本產品「營養標示」非強制標示項目"
-        },
-        {
-          "id": "family-1364682",
-          "name": "高山高麗菜500g",
-          "original_price": 0,
-          "friendly_price": 0,
-          "discount_percent": 0,
-          "image_url": "https://foodsafety.family.com.tw/product_img/003004.1364682.jpg",
           "stock": "",
           "category": "生鮮蔬果沙拉",
           "store_name": "全家便利商店",
@@ -8781,19 +8755,6 @@
           "store_name": "全家便利商店",
           "address": "",
           "note": "熱量71.5大卡，本包裝含10份"
-        },
-        {
-          "id": "family-0136660",
-          "name": "阿奇儂開心果金絲脆摩納餅",
-          "original_price": 0,
-          "friendly_price": 0,
-          "discount_percent": 0,
-          "image_url": "https://foodsafety.family.com.tw/product_img/003004.0136660.jpg",
-          "stock": "",
-          "category": "冰品",
-          "store_name": "全家便利商店",
-          "address": "",
-          "note": "熱量155.9大卡，本包裝含1份"
         },
         {
           "id": "family-0213848",
