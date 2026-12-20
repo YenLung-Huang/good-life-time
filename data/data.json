@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T18:07:54.252089+08:00",
+  "updated_at": "2026-12-20T23:40:54.065330+08:00",
   "stores": [
     {
       "id": "family",
@@ -3271,6 +3271,19 @@
           "note": "熱量182大卡，本包裝含1份"
         },
         {
+          "id": "family-0987506",
+          "name": "一口吃烏魚子",
+          "original_price": 0,
+          "friendly_price": 0,
+          "discount_percent": 0,
+          "image_url": "https://foodsafety.family.com.tw/product_img/003004.0987506.jpg",
+          "stock": "",
+          "category": "小菜、滷味、湯品",
+          "store_name": "全家便利商店",
+          "address": "",
+          "note": "熱量43大卡，本包裝含1份"
+        },
+        {
           "id": "family-1032099",
           "name": "法式香草嫩雞胸",
           "original_price": 0,
@@ -3464,6 +3477,19 @@
           "store_name": "全家便利商店",
           "address": "",
           "note": "熱量122大卡，本包裝含1份"
+        },
+        {
+          "id": "family-1383135",
+          "name": "柚香水蘿蔔80g",
+          "original_price": 0,
+          "friendly_price": 0,
+          "discount_percent": 0,
+          "image_url": "https://foodsafety.family.com.tw/product_img/003004.1383135.jpg",
+          "stock": "",
+          "category": "小菜、滷味、湯品",
+          "store_name": "全家便利商店",
+          "address": "",
+          "note": "熱量57.7大卡，本包裝含1份"
         },
         {
           "id": "family-1400711",
