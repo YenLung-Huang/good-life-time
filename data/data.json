@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T09:48:45.873506+08:00",
+  "updated_at": "2026-12-21T16:24:16.404023+08:00",
   "stores": [
     {
       "id": "family",
@@ -8524,7 +8524,7 @@
         },
         {
           "id": "family-1530833",
-          "name": "馬-甜玉米",
+          "name": "甜玉米",
           "original_price": 0,
           "friendly_price": 0,
           "discount_percent": 0,
@@ -8537,7 +8537,7 @@
         },
         {
           "id": "family-1536011",
-          "name": "馬-起司魚板棒(豆腐造型)",
+          "name": "起司魚板棒(豆腐造型)",
           "original_price": 0,
           "friendly_price": 0,
           "discount_percent": 0,
@@ -20665,6 +20665,32 @@
           "note": "熱量124.5大卡，本包裝含2份"
         },
         {
+          "id": "family-1621985",
+          "name": "金莎彩蛋",
+          "original_price": 0,
+          "friendly_price": 0,
+          "discount_percent": 0,
+          "image_url": "https://foodsafety.family.com.tw/product_img/003004.1621985.jpg",
+          "stock": "",
+          "category": "點心零食",
+          "store_name": "全家便利商店",
+          "address": "",
+          "note": "熱量51.3大卡，本包裝含10份"
+        },
+        {
+          "id": "family-1621999",
+          "name": "金莎黑彩蛋",
+          "original_price": 0,
+          "friendly_price": 0,
+          "discount_percent": 0,
+          "image_url": "https://foodsafety.family.com.tw/product_img/003004.1621999.jpg",
+          "stock": "",
+          "category": "點心零食",
+          "store_name": "全家便利商店",
+          "address": "",
+          "note": "熱量52大卡，本包裝含10份"
+        },
+        {
           "id": "family-1622018",
           "name": "酷洛米造型可可",
           "original_price": 0,
@@ -20715,6 +20741,19 @@
           "store_name": "全家便利商店",
           "address": "",
           "note": "熱量31.2大卡，本包裝含1份"
+        },
+        {
+          "id": "family-1623232",
+          "name": "ＡＷ荔枝冰茶超值包",
+          "original_price": 0,
+          "friendly_price": 0,
+          "discount_percent": 0,
+          "image_url": "https://foodsafety.family.com.tw/product_img/003004.1623232.jpg",
+          "stock": "",
+          "category": "點心零食",
+          "store_name": "全家便利商店",
+          "address": "",
+          "note": "熱量5大卡，本包裝含22份"
         },
         {
           "id": "family-1623250",
