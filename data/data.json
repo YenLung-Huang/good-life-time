@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T16:24:16.404023+08:00",
+  "updated_at": "2026-12-22T02:04:40.271019+08:00",
   "stores": [
     {
       "id": "family",
@@ -1438,19 +1438,6 @@
           "note": "熱量480大卡，本包裝含1份"
         },
         {
-          "id": "family-1587276",
-          "name": "麻婆豆腐波浪麵",
-          "original_price": 0,
-          "friendly_price": 0,
-          "discount_percent": 0,
-          "image_url": "https://foodsafety.family.com.tw/product_img/003004.1587276.jpg",
-          "stock": "",
-          "category": "主餐麵食",
-          "store_name": "全家便利商店",
-          "address": "",
-          "note": "熱量494大卡，本包裝含1份"
-        },
-        {
           "id": "family-1587721",
           "name": "蕃茄起司手工千層麵",
           "original_price": 0,
@@ -1553,19 +1540,6 @@
           "store_name": "全家便利商店",
           "address": "",
           "note": "熱量709大卡，本包裝含1份"
-        },
-        {
-          "id": "family-1605767",
-          "name": "麻油菇菇拌麵",
-          "original_price": 0,
-          "friendly_price": 0,
-          "discount_percent": 0,
-          "image_url": "https://foodsafety.family.com.tw/product_img/003004.1605767.jpg",
-          "stock": "",
-          "category": "主餐麵食",
-          "store_name": "全家便利商店",
-          "address": "",
-          "note": "熱量490大卡，本包裝含1份"
         },
         {
           "id": "family-1607705",
@@ -2036,6 +2010,19 @@
           "note": "熱量186大卡，本包裝含1份"
         },
         {
+          "id": "family-0032359",
+          "name": "茼蒿(玉美)",
+          "original_price": 0,
+          "friendly_price": 0,
+          "discount_percent": 0,
+          "image_url": "https://foodsafety.family.com.tw/product_img/003004.0032359.jpg",
+          "stock": "",
+          "category": "生鮮蔬果沙拉",
+          "store_name": "全家便利商店",
+          "address": "",
+          "note": "本產品「營養標示」非強制標示項目"
+        },
+        {
           "id": "family-0052567",
           "name": "剝皮蒜仁",
           "original_price": 0,
@@ -2361,6 +2348,19 @@
           "note": "本產品「營養標示」非強制標示項目"
         },
         {
+          "id": "family-1324470",
+          "name": "南投履歷珍珠柑（常溫原果）",
+          "original_price": 0,
+          "friendly_price": 0,
+          "discount_percent": 0,
+          "image_url": "https://foodsafety.family.com.tw/product_img/003004.1324470.jpg",
+          "stock": "",
+          "category": "生鮮蔬果沙拉",
+          "store_name": "全家便利商店",
+          "address": "",
+          "note": "本產品「營養標示」非強制標示項目"
+        },
+        {
           "id": "family-1331592",
           "name": "日式和風醬",
           "original_price": 0,
@@ -2445,6 +2445,19 @@
           "friendly_price": 0,
           "discount_percent": 0,
           "image_url": "https://foodsafety.family.com.tw/product_img/003004.1350336.jpg",
+          "stock": "",
+          "category": "生鮮蔬果沙拉",
+          "store_name": "全家便利商店",
+          "address": "",
+          "note": "本產品「營養標示」非強制標示項目"
+        },
+        {
+          "id": "family-1352188",
+          "name": "有機菠菜(玉美)",
+          "original_price": 0,
+          "friendly_price": 0,
+          "discount_percent": 0,
+          "image_url": "https://foodsafety.family.com.tw/product_img/003004.1352188.jpg",
           "stock": "",
           "category": "生鮮蔬果沙拉",
           "store_name": "全家便利商店",
@@ -3830,6 +3843,19 @@
           "note": "熱量104.4大卡，本包裝含1份"
         },
         {
+          "id": "family-1620052",
+          "name": "韓式泡菜",
+          "original_price": 0,
+          "friendly_price": 0,
+          "discount_percent": 0,
+          "image_url": "https://foodsafety.family.com.tw/product_img/003004.1620052.jpg",
+          "stock": "",
+          "category": "小菜、滷味、湯品",
+          "store_name": "全家便利商店",
+          "address": "",
+          "note": "熱量56.3大卡，本包裝含3.2份"
+        },
+        {
           "id": "family-1620098",
           "name": "黃金泡菜",
           "original_price": 0,
@@ -3945,6 +3971,19 @@
           "store_name": "全家便利商店",
           "address": "",
           "note": "熱量119.8大卡，本包裝含1份"
+        },
+        {
+          "id": "family-1638675",
+          "name": "阿嬤的菜脯蛋",
+          "original_price": 0,
+          "friendly_price": 0,
+          "discount_percent": 0,
+          "image_url": "https://foodsafety.family.com.tw/product_img/003004.1638675.jpg",
+          "stock": "",
+          "category": "小菜、滷味、湯品",
+          "store_name": "全家便利商店",
+          "address": "",
+          "note": "熱量129大卡，本包裝含1份"
         },
         {
           "id": "family-0025637",
@@ -4403,7 +4442,7 @@
         },
         {
           "id": "family-1432069",
-          "name": "香草卡士達泡芙",
+          "name": "（區）香草卡士達泡芙",
           "original_price": 0,
           "friendly_price": 0,
           "discount_percent": 0,
@@ -5247,19 +5286,6 @@
           "note": "熱量443大卡，本包裝含1份"
         },
         {
-          "id": "family-1252594",
-          "name": "醇可可生土司",
-          "original_price": 0,
-          "friendly_price": 0,
-          "discount_percent": 0,
-          "image_url": "https://foodsafety.family.com.tw/product_img/003004.1252594.jpg",
-          "stock": "",
-          "category": "麵包",
-          "store_name": "全家便利商店",
-          "address": "",
-          "note": "熱量275.1大卡，本包裝含1份"
-        },
-        {
           "id": "family-1316493",
           "name": "巧克力麻糬QQ可頌",
           "original_price": 0,
@@ -5336,19 +5362,6 @@
           "store_name": "全家便利商店",
           "address": "",
           "note": "熱量234大卡，本包裝含1份"
-        },
-        {
-          "id": "family-1406553",
-          "name": "莫札瑞拉起司火腿貝果",
-          "original_price": 0,
-          "friendly_price": 0,
-          "discount_percent": 0,
-          "image_url": "https://foodsafety.family.com.tw/product_img/003004.1406553.jpg",
-          "stock": "",
-          "category": "麵包",
-          "store_name": "全家便利商店",
-          "address": "",
-          "note": "熱量252大卡，本包裝含1份"
         },
         {
           "id": "family-1406567",
@@ -14722,6 +14735,32 @@
           "store_name": "全家便利商店",
           "address": "",
           "note": "熱量11.3大卡，本包裝含2份"
+        },
+        {
+          "id": "family-1642262",
+          "name": "燒ㄑ雪融拿鐵",
+          "original_price": 0,
+          "friendly_price": 0,
+          "discount_percent": 0,
+          "image_url": "https://foodsafety.family.com.tw/product_img/003004.1642262.jpg",
+          "stock": "",
+          "category": "一般飲料",
+          "store_name": "全家便利商店",
+          "address": "",
+          "note": "熱量169大卡，本包裝含1份"
+        },
+        {
+          "id": "family-1642385",
+          "name": "燒ㄑ極韻金豆拿鐵",
+          "original_price": 0,
+          "friendly_price": 0,
+          "discount_percent": 0,
+          "image_url": "https://foodsafety.family.com.tw/product_img/003004.1642385.jpg",
+          "stock": "",
+          "category": "一般飲料",
+          "store_name": "全家便利商店",
+          "address": "",
+          "note": "熱量155大卡，本包裝含1份"
         },
         {
           "id": "family-1643086",
