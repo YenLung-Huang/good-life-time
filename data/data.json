@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T08:34:01.180573+08:00",
+  "updated_at": "2026-12-22T15:02:54.746694+08:00",
   "stores": [
     {
       "id": "family",
@@ -2349,7 +2349,7 @@
         },
         {
           "id": "family-1324470",
-          "name": "南投履歷珍珠柑（常溫原果）",
+          "name": "南投履歷珍珠柑(常溫原果)",
           "original_price": 0,
           "friendly_price": 0,
           "discount_percent": 0,
@@ -2505,7 +2505,7 @@
         },
         {
           "id": "family-1352229",
-          "name": "有機小松菜（玉美）",
+          "name": "有機小松菜(玉美)",
           "original_price": 0,
           "friendly_price": 0,
           "discount_percent": 0,
@@ -4442,7 +4442,7 @@
         },
         {
           "id": "family-1432069",
-          "name": "（區）香草卡士達泡芙",
+          "name": "香草卡士達泡芙",
           "original_price": 0,
           "friendly_price": 0,
           "discount_percent": 0,
