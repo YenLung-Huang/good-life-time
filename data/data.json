@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T15:13:54.271753+08:00",
+  "updated_at": "2026-12-23T22:56:10.012535+08:00",
   "stores": [
     {
       "id": "family",
@@ -564,7 +564,7 @@
           "category": "壽司手卷飯糰",
           "store_name": "全家便利商店",
           "address": "",
-          "note": "熱量289大卡，本包裝含1份"
+          "note": "熱量291大卡，本包裝含1份"
         },
         {
           "id": "family-1645183",
@@ -1696,19 +1696,6 @@
           "store_name": "全家便利商店",
           "address": "",
           "note": "熱量676大卡，本包裝含1份"
-        },
-        {
-          "id": "family-1636605",
-          "name": "巴東牛肉飯",
-          "original_price": 0,
-          "friendly_price": 0,
-          "discount_percent": 0,
-          "image_url": "https://foodsafety.family.com.tw/product_img/003004.1636605.jpg",
-          "stock": "",
-          "category": "主餐麵食",
-          "store_name": "全家便利商店",
-          "address": "",
-          "note": "熱量466大卡，本包裝含1份"
         },
         {
           "id": "family-1636623",
@@ -4103,6 +4090,45 @@
           "note": "熱量129大卡，本包裝含1份"
         },
         {
+          "id": "family-1641666",
+          "name": "醬燒雞胸肉串",
+          "original_price": 0,
+          "friendly_price": 0,
+          "discount_percent": 0,
+          "image_url": "https://foodsafety.family.com.tw/product_img/003004.1641666.jpg",
+          "stock": "",
+          "category": "小菜、滷味、湯品",
+          "store_name": "全家便利商店",
+          "address": "",
+          "note": "熱量118.9大卡，本包裝含1份"
+        },
+        {
+          "id": "family-1641707",
+          "name": "唐辛子雞腿肉串",
+          "original_price": 0,
+          "friendly_price": 0,
+          "discount_percent": 0,
+          "image_url": "https://foodsafety.family.com.tw/product_img/003004.1641707.jpg",
+          "stock": "",
+          "category": "小菜、滷味、湯品",
+          "store_name": "全家便利商店",
+          "address": "",
+          "note": "熱量114.3大卡，本包裝含1份"
+        },
+        {
+          "id": "family-1641725",
+          "name": "醬燒軟骨雞肉丸串",
+          "original_price": 0,
+          "friendly_price": 0,
+          "discount_percent": 0,
+          "image_url": "https://foodsafety.family.com.tw/product_img/003004.1641725.jpg",
+          "stock": "",
+          "category": "小菜、滷味、湯品",
+          "store_name": "全家便利商店",
+          "address": "",
+          "note": "熱量171.7大卡，本包裝含1份"
+        },
+        {
           "id": "family-1641739",
           "name": "炙烤七里香串",
           "original_price": 0,
@@ -4933,6 +4959,19 @@
           "store_name": "全家便利商店",
           "address": "",
           "note": "熱量103大卡，本包裝含1份"
+        },
+        {
+          "id": "family-1643072",
+          "name": "麝香葡萄大福",
+          "original_price": 0,
+          "friendly_price": 0,
+          "discount_percent": 0,
+          "image_url": "https://foodsafety.family.com.tw/product_img/003004.1643072.jpg",
+          "stock": "",
+          "category": "蛋糕甜品",
+          "store_name": "全家便利商店",
+          "address": "",
+          "note": "熱量150.5大卡，本包裝含1份"
         },
         {
           "id": "family-1761254",
@@ -8133,6 +8172,19 @@
           "note": "熱量156.8大卡，本包裝含1份"
         },
         {
+          "id": "family-1191552",
+          "name": "嚴選鮮番薯（退轉用）",
+          "original_price": 0,
+          "friendly_price": 0,
+          "discount_percent": 0,
+          "image_url": "https://foodsafety.family.com.tw/product_img/003004.1191552.jpg",
+          "stock": "",
+          "category": "燒烤食品",
+          "store_name": "全家便利商店",
+          "address": "",
+          "note": "本產品「營養標示」非強制標示項目"
+        },
+        {
           "id": "family-1193354",
           "name": "塔塔醬鱈魚排",
           "original_price": 0,
@@ -10900,19 +10952,6 @@
           "store_name": "全家便利商店",
           "address": "",
           "note": "熱量251大卡，本包裝含3份"
-        },
-        {
-          "id": "family-2410476",
-          "name": "鮮肉湯圓",
-          "original_price": 0,
-          "friendly_price": 0,
-          "discount_percent": 0,
-          "image_url": "https://foodsafety.family.com.tw/product_img/003004.2410476.jpg",
-          "stock": "",
-          "category": "冷凍食品",
-          "store_name": "全家便利商店",
-          "address": "",
-          "note": "熱量302大卡，本包裝含2份"
         },
         {
           "id": "family-2410549",
