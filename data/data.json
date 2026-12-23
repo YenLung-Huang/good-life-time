@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T09:02:26.345329+08:00",
+  "updated_at": "2026-12-23T15:13:54.271753+08:00",
   "stores": [
     {
       "id": "family",
@@ -1683,6 +1683,19 @@
           "store_name": "全家便利商店",
           "address": "",
           "note": "熱量685大卡，本包裝含1份"
+        },
+        {
+          "id": "family-1623228",
+          "name": "起司炸雞香料咖哩飯",
+          "original_price": 0,
+          "friendly_price": 0,
+          "discount_percent": 0,
+          "image_url": "https://foodsafety.family.com.tw/product_img/003004.1623228.jpg",
+          "stock": "",
+          "category": "主餐麵食",
+          "store_name": "全家便利商店",
+          "address": "",
+          "note": "熱量676大卡，本包裝含1份"
         },
         {
           "id": "family-1636605",
@@ -5833,7 +5846,7 @@
         },
         {
           "id": "family-1645579",
-          "name": "一配醇可可生土司",
+          "name": "醇可可生土司",
           "original_price": 0,
           "friendly_price": 0,
           "discount_percent": 0,
@@ -5846,7 +5859,7 @@
         },
         {
           "id": "family-1646361",
-          "name": "一配燻烤火腿起司貝果",
+          "name": "燻烤火腿起司貝果",
           "original_price": 0,
           "friendly_price": 0,
           "discount_percent": 0,
@@ -24016,7 +24029,7 @@
           "category": "點心零食",
           "store_name": "全家便利商店",
           "address": "",
-          "note": "熱量31.5大卡，本包裝含1份"
+          "note": "熱量24.1大卡，本包裝含1份"
         },
         {
           "id": "family-4119997",
