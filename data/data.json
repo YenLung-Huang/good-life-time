@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T14:44:36.688516+08:00",
+  "updated_at": "2026-12-24T22:26:19.395689+08:00",
   "stores": [
     {
       "id": "family",
@@ -1503,19 +1503,6 @@
           "note": "熱量347大卡，本包裝含1份"
         },
         {
-          "id": "family-1591877",
-          "name": "小米薏仁雞肉粥",
-          "original_price": 0,
-          "friendly_price": 0,
-          "discount_percent": 0,
-          "image_url": "https://foodsafety.family.com.tw/product_img/003004.1591877.jpg",
-          "stock": "",
-          "category": "主餐麵食",
-          "store_name": "全家便利商店",
-          "address": "",
-          "note": "熱量297大卡，本包裝含1份"
-        },
-        {
           "id": "family-1592223",
           "name": "菠菜牛肉蛋拌飯",
           "original_price": 0,
@@ -2296,19 +2283,6 @@
           "note": "熱量60.4大卡，本包裝含1份"
         },
         {
-          "id": "family-0974701",
-          "name": "履歷牛番茄",
-          "original_price": 0,
-          "friendly_price": 0,
-          "discount_percent": 0,
-          "image_url": "https://foodsafety.family.com.tw/product_img/003004.0974701.jpg",
-          "stock": "",
-          "category": "生鮮蔬果沙拉",
-          "store_name": "全家便利商店",
-          "address": "",
-          "note": "本產品「營養標示」非強制標示項目"
-        },
-        {
           "id": "family-0986564",
           "name": "KC陽光黃玉米(即食)",
           "original_price": 0,
@@ -2957,19 +2931,6 @@
           "store_name": "全家便利商店",
           "address": "",
           "note": "熱量21.4大卡，本包裝含1份"
-        },
-        {
-          "id": "family-1566967",
-          "name": "彩蔬纖麥麵沙拉",
-          "original_price": 0,
-          "friendly_price": 0,
-          "discount_percent": 0,
-          "image_url": "https://foodsafety.family.com.tw/product_img/003004.1566967.jpg",
-          "stock": "",
-          "category": "生鮮蔬果沙拉",
-          "store_name": "全家便利商店",
-          "address": "",
-          "note": "熱量232大卡，本包裝含1份"
         },
         {
           "id": "family-1566971",
@@ -9626,19 +9587,6 @@
           "store_name": "全家便利商店",
           "address": "",
           "note": "熱量133.3大卡，本包裝含1份"
-        },
-        {
-          "id": "family-1523139",
-          "name": "丸永製檸檬蛋糕風味冰棒",
-          "original_price": 0,
-          "friendly_price": 0,
-          "discount_percent": 0,
-          "image_url": "https://foodsafety.family.com.tw/product_img/003004.1523139.jpg",
-          "stock": "",
-          "category": "冰品",
-          "store_name": "全家便利商店",
-          "address": "",
-          "note": "熱量216.7大卡，本包裝含1份"
         },
         {
           "id": "family-1523266",
@@ -19311,6 +19259,19 @@
           "store_name": "全家便利商店",
           "address": "",
           "note": "熱量49大卡，本包裝含6份"
+        },
+        {
+          "id": "family-1239110",
+          "name": "彩虹糖熱帶水果口味38G",
+          "original_price": 0,
+          "friendly_price": 0,
+          "discount_percent": 0,
+          "image_url": "https://foodsafety.family.com.tw/product_img/003004.1239110.jpg",
+          "stock": "",
+          "category": "點心零食",
+          "store_name": "全家便利商店",
+          "address": "",
+          "note": "熱量153大卡，本包裝含1份"
         },
         {
           "id": "family-1266086",
