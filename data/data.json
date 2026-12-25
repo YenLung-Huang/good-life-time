@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T14:17:21.599223+08:00",
+  "updated_at": "2026-12-25T22:09:56.565843+08:00",
   "stores": [
     {
       "id": "family",
@@ -8848,19 +8848,6 @@
           "note": "本產品「營養標示」非強制標示項目"
         },
         {
-          "id": "family-1108424",
-          "name": "泰式椒麻鵪鶉蛋",
-          "original_price": 0,
-          "friendly_price": 0,
-          "discount_percent": 0,
-          "image_url": "https://foodsafety.family.com.tw/product_img/003004.1108424.jpg",
-          "stock": "",
-          "category": "蛋品",
-          "store_name": "全家便利商店",
-          "address": "",
-          "note": "熱量83大卡，本包裝含2份"
-        },
-        {
           "id": "family-1216631",
           "name": "牧場直送生食鮮蛋",
           "original_price": 0,
@@ -8963,19 +8950,6 @@
           "store_name": "全家便利商店",
           "address": "",
           "note": "熱量86大卡，本包裝含6份"
-        },
-        {
-          "id": "family-2270022",
-          "name": "樂禮冷藏鮮蛋",
-          "original_price": 0,
-          "friendly_price": 0,
-          "discount_percent": 0,
-          "image_url": "https://foodsafety.family.com.tw/product_img/003004.2270022.jpg",
-          "stock": "",
-          "category": "蛋品",
-          "store_name": "全家便利商店",
-          "address": "",
-          "note": "本產品「營養標示」非強制標示項目"
         },
         {
           "id": "family-2270036",
@@ -14527,19 +14501,6 @@
           "store_name": "全家便利商店",
           "address": "",
           "note": "熱量0大卡，本包裝含2份"
-        },
-        {
-          "id": "family-1547773",
-          "name": "PABLO茉窨青檸綠茶",
-          "original_price": 0,
-          "friendly_price": 0,
-          "discount_percent": 0,
-          "image_url": "https://foodsafety.family.com.tw/product_img/003004.1547773.jpg",
-          "stock": "",
-          "category": "一般飲料",
-          "store_name": "全家便利商店",
-          "address": "",
-          "note": "熱量144大卡，本包裝含1份"
         },
         {
           "id": "family-1548715",
