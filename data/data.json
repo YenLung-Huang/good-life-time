@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T19:27:23.049212+08:00",
+  "updated_at": "2026-12-28T01:28:54.433604+08:00",
   "stores": [
     {
       "id": "family",
@@ -1490,19 +1490,6 @@
           "note": "熱量537大卡，本包裝含1份"
         },
         {
-          "id": "family-1591863",
-          "name": "輕藜蔬活腿丁餐盒",
-          "original_price": 0,
-          "friendly_price": 0,
-          "discount_percent": 0,
-          "image_url": "https://foodsafety.family.com.tw/product_img/003004.1591863.jpg",
-          "stock": "",
-          "category": "主餐麵食",
-          "store_name": "全家便利商店",
-          "address": "",
-          "note": "熱量347大卡，本包裝含1份"
-        },
-        {
           "id": "family-1592223",
           "name": "菠菜牛肉蛋拌飯",
           "original_price": 0,
@@ -1969,19 +1956,6 @@
           "store_name": "全家便利商店",
           "address": "",
           "note": "熱量193大卡，本包裝含1份"
-        },
-        {
-          "id": "family-1612120",
-          "name": "黃金魚堡",
-          "original_price": 0,
-          "friendly_price": 0,
-          "discount_percent": 0,
-          "image_url": "https://foodsafety.family.com.tw/product_img/003004.1612120.jpg",
-          "stock": "",
-          "category": "三明治漢堡",
-          "store_name": "全家便利商店",
-          "address": "",
-          "note": "熱量309大卡，本包裝含1份"
         },
         {
           "id": "family-1625539",
@@ -4894,19 +4868,6 @@
           "store_name": "全家便利商店",
           "address": "",
           "note": "熱量250大卡，本包裝含1份"
-        },
-        {
-          "id": "family-1637665",
-          "name": "薑鉤盃",
-          "original_price": 0,
-          "friendly_price": 0,
-          "discount_percent": 0,
-          "image_url": "https://foodsafety.family.com.tw/product_img/003004.1637665.jpg",
-          "stock": "",
-          "category": "蛋糕甜品",
-          "store_name": "全家便利商店",
-          "address": "",
-          "note": "熱量300大卡，本包裝含1份"
         },
         {
           "id": "family-1643068",
