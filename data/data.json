@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T16:52:06.658046+08:00",
+  "updated_at": "2026-12-29T03:45:50.735526+08:00",
   "stores": [
     {
       "id": "family",
@@ -396,19 +396,6 @@
           "store_name": "全家便利商店",
           "address": "",
           "note": "熱量171大卡，本包裝含1份"
-        },
-        {
-          "id": "family-1567436",
-          "name": "熊本麥味噌雞肉飯糰",
-          "original_price": 0,
-          "friendly_price": 0,
-          "discount_percent": 0,
-          "image_url": "https://foodsafety.family.com.tw/product_img/003004.1567436.jpg",
-          "stock": "",
-          "category": "壽司手卷飯糰",
-          "store_name": "全家便利商店",
-          "address": "",
-          "note": "熱量166大卡，本包裝含1份"
         },
         {
           "id": "family-1585806",
@@ -1711,19 +1698,6 @@
           "note": "熱量471大卡，本包裝含1份"
         },
         {
-          "id": "family-0554650",
-          "name": "香雞蛋堡",
-          "original_price": 0,
-          "friendly_price": 0,
-          "discount_percent": 0,
-          "image_url": "https://foodsafety.family.com.tw/product_img/003004.0554650.jpg",
-          "stock": "",
-          "category": "三明治漢堡",
-          "store_name": "全家便利商店",
-          "address": "",
-          "note": "熱量254大卡，本包裝含1份"
-        },
-        {
           "id": "family-0791147",
           "name": "火腿起司蛋三明治",
           "original_price": 0,
@@ -1748,19 +1722,6 @@
           "store_name": "全家便利商店",
           "address": "",
           "note": "熱量208大卡，本包裝含1份"
-        },
-        {
-          "id": "family-1070336",
-          "name": "豬肉起司蛋堡",
-          "original_price": 0,
-          "friendly_price": 0,
-          "discount_percent": 0,
-          "image_url": "https://foodsafety.family.com.tw/product_img/003004.1070336.jpg",
-          "stock": "",
-          "category": "三明治漢堡",
-          "store_name": "全家便利商店",
-          "address": "",
-          "note": "熱量237大卡，本包裝含1份"
         },
         {
           "id": "family-1166892",
@@ -2608,6 +2569,19 @@
           "note": "熱量92.4大卡，本包裝含1份"
         },
         {
+          "id": "family-1362371",
+          "name": "履歷牛番茄",
+          "original_price": 0,
+          "friendly_price": 0,
+          "discount_percent": 0,
+          "image_url": "https://foodsafety.family.com.tw/product_img/003004.1362371.jpg",
+          "stock": "",
+          "category": "生鮮蔬果沙拉",
+          "store_name": "全家便利商店",
+          "address": "",
+          "note": "本產品「營養標示」非強制標示項目"
+        },
+        {
           "id": "family-1362399",
           "name": "履歷台東老薑",
           "original_price": 0,
@@ -2892,19 +2866,6 @@
           "store_name": "全家便利商店",
           "address": "",
           "note": "熱量104大卡，本包裝含1份"
-        },
-        {
-          "id": "family-1436118",
-          "name": "歐式田園沙拉",
-          "original_price": 0,
-          "friendly_price": 0,
-          "discount_percent": 0,
-          "image_url": "https://foodsafety.family.com.tw/product_img/003004.1436118.jpg",
-          "stock": "",
-          "category": "生鮮蔬果沙拉",
-          "store_name": "全家便利商店",
-          "address": "",
-          "note": "熱量21.4大卡，本包裝含1份"
         },
         {
           "id": "family-1566971",
@@ -4740,19 +4701,6 @@
           "note": "熱量256.6大卡，本包裝含1份"
         },
         {
-          "id": "family-1593192",
-          "name": "紅茶奶霜蜂蜜蛋糕",
-          "original_price": 0,
-          "friendly_price": 0,
-          "discount_percent": 0,
-          "image_url": "https://foodsafety.family.com.tw/product_img/003004.1593192.jpg",
-          "stock": "",
-          "category": "蛋糕甜品",
-          "store_name": "全家便利商店",
-          "address": "",
-          "note": "熱量267.1大卡，本包裝含1份"
-        },
-        {
           "id": "family-1593247",
           "name": "檸檬雙餡生甜甜圈",
           "original_price": 0,
@@ -5453,19 +5401,6 @@
           "store_name": "全家便利商店",
           "address": "",
           "note": "熱量258大卡，本包裝含1份"
-        },
-        {
-          "id": "family-1406276",
-          "name": "花生巧克力軟法",
-          "original_price": 0,
-          "friendly_price": 0,
-          "discount_percent": 0,
-          "image_url": "https://foodsafety.family.com.tw/product_img/003004.1406276.jpg",
-          "stock": "",
-          "category": "麵包",
-          "store_name": "全家便利商店",
-          "address": "",
-          "note": "熱量300大卡，本包裝含1份"
         },
         {
           "id": "family-1406549",
