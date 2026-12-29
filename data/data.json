@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T03:45:50.735526+08:00",
+  "updated_at": "2026-12-29T10:45:22.379023+08:00",
   "stores": [
     {
       "id": "family",
@@ -8030,7 +8030,7 @@
         },
         {
           "id": "family-1191552",
-          "name": "嚴選鮮番薯（退轉用）",
+          "name": "嚴選鮮番薯",
           "original_price": 0,
           "friendly_price": 0,
           "discount_percent": 0,
@@ -8771,7 +8771,7 @@
         },
         {
           "id": "family-1550114",
-          "name": "蒸煮蛋（帶殼）",
+          "name": "蒸煮蛋(帶殼)",
           "original_price": 0,
           "friendly_price": 0,
           "discount_percent": 0,
@@ -17052,7 +17052,7 @@
         },
         {
           "id": "family-3330849",
-          "name": "選—愛之味牛奶花生",
+          "name": "愛之味牛奶花生",
           "original_price": 0,
           "friendly_price": 0,
           "discount_percent": 0,
