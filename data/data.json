@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T07:42:39.901785+08:00",
+  "updated_at": "2026-12-30T11:45:35.011933+08:00",
   "stores": [
     {
       "id": "family",
@@ -347,7 +347,7 @@
         },
         {
           "id": "family-1538413",
-          "name": "一配蜜汁燒肉飯飯糰（區）",
+          "name": "蜜汁燒肉飯飯糰",
           "original_price": 0,
           "friendly_price": 0,
           "discount_percent": 0,
@@ -5755,7 +5755,7 @@
         },
         {
           "id": "family-1646357",
-          "name": "一配草莓生土司",
+          "name": "草莓生土司",
           "original_price": 0,
           "friendly_price": 0,
           "discount_percent": 0,
@@ -5781,7 +5781,7 @@
         },
         {
           "id": "family-1646375",
-          "name": "一配柚香明太子鹽可頌",
+          "name": "柚香明太子鹽可頌",
           "original_price": 0,
           "friendly_price": 0,
           "discount_percent": 0,
