@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T19:33:28.692846+08:00",
+  "updated_at": "2026-12-31T02:42:44.346758+08:00",
   "stores": [
     {
       "id": "family",
@@ -10356,19 +10356,6 @@
           "note": "熱量128大卡，本包裝含3份"
         },
         {
-          "id": "family-0924829",
-          "name": "可樂餅(植覺生活)",
-          "original_price": 0,
-          "friendly_price": 0,
-          "discount_percent": 0,
-          "image_url": "https://foodsafety.family.com.tw/product_img/003004.0924829.jpg",
-          "stock": "",
-          "category": "冷凍食品",
-          "store_name": "全家便利商店",
-          "address": "",
-          "note": "熱量239.3大卡，本包裝含1份"
-        },
-        {
           "id": "family-0928100",
           "name": "豆乳雞",
           "original_price": 0,
@@ -14826,6 +14813,19 @@
           "store_name": "全家便利商店",
           "address": "",
           "note": "熱量100.8大卡，本包裝含1份"
+        },
+        {
+          "id": "family-1651877",
+          "name": "威金森綜合麝香葡萄碳酸水",
+          "original_price": 0,
+          "friendly_price": 0,
+          "discount_percent": 0,
+          "image_url": "https://foodsafety.family.com.tw/product_img/003004.1651877.jpg",
+          "stock": "",
+          "category": "一般飲料",
+          "store_name": "全家便利商店",
+          "address": "",
+          "note": "熱量6大卡，本包裝含2份"
         },
         {
           "id": "family-2910012",
@@ -20886,6 +20886,19 @@
           "note": "熱量237大卡，本包裝含1份"
         },
         {
+          "id": "family-1637956",
+          "name": "星太郎點心麵—玉米濃湯麵包盅風",
+          "original_price": 0,
+          "friendly_price": 0,
+          "discount_percent": 0,
+          "image_url": "https://foodsafety.family.com.tw/product_img/003004.1637956.jpg",
+          "stock": "",
+          "category": "點心零食",
+          "store_name": "全家便利商店",
+          "address": "",
+          "note": "熱量159大卡，本包裝含2份"
+        },
+        {
           "id": "family-1638293",
           "name": "可樂果原味好結果組合袋",
           "original_price": 0,
@@ -20897,6 +20910,32 @@
           "store_name": "全家便利商店",
           "address": "",
           "note": "熱量126大卡，本包裝含6份"
+        },
+        {
+          "id": "family-1638552",
+          "name": "可樂果黑旋風當歸烏骨雞湯口味",
+          "original_price": 0,
+          "friendly_price": 0,
+          "discount_percent": 0,
+          "image_url": "https://foodsafety.family.com.tw/product_img/003004.1638552.jpg",
+          "stock": "",
+          "category": "點心零食",
+          "store_name": "全家便利商店",
+          "address": "",
+          "note": "熱量109大卡，本包裝含3份"
+        },
+        {
+          "id": "family-1638611",
+          "name": "日本全家原味年輪蛋糕１８個入",
+          "original_price": 0,
+          "friendly_price": 0,
+          "discount_percent": 0,
+          "image_url": "https://foodsafety.family.com.tw/product_img/003004.1638611.jpg",
+          "stock": "",
+          "category": "點心零食",
+          "store_name": "全家便利商店",
+          "address": "",
+          "note": "熱量802.9大卡，本包裝含1份"
         },
         {
           "id": "family-1639421",
@@ -24472,19 +24511,6 @@
           "store_name": "全家便利商店",
           "address": "",
           "note": "熱量521大卡，本包裝含1份"
-        },
-        {
-          "id": "family-0754929",
-          "name": "三明治火腿-添加DHA藻油",
-          "original_price": 0,
-          "friendly_price": 0,
-          "discount_percent": 0,
-          "image_url": "https://foodsafety.family.com.tw/product_img/003004.0754929.jpg",
-          "stock": "",
-          "category": "加工食品",
-          "store_name": "全家便利商店",
-          "address": "",
-          "note": "熱量65大卡，本包裝含4份"
         },
         {
           "id": "family-0755975",
