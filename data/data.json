@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T08:06:23.531960+08:00",
+  "updated_at": "2026-12-31T14:18:50.193736+08:00",
   "stores": [
     {
       "id": "family",
@@ -1683,6 +1683,19 @@
           "store_name": "全家便利商店",
           "address": "",
           "note": "熱量774大卡，本包裝含1份"
+        },
+        {
+          "id": "family-1647135",
+          "name": "金棗炸鯖魚排小米便當",
+          "original_price": 0,
+          "friendly_price": 0,
+          "discount_percent": 0,
+          "image_url": "https://foodsafety.family.com.tw/product_img/003004.1647135.jpg",
+          "stock": "",
+          "category": "主餐麵食",
+          "store_name": "全家便利商店",
+          "address": "",
+          "note": "熱量560大卡，本包裝含1份"
         },
         {
           "id": "family-1648113",
