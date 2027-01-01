@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T17:19:11.378432+08:00",
+  "updated_at": "2027-01-02T01:38:28.122202+08:00",
   "stores": [
     {
       "id": "family",
@@ -3087,19 +3087,6 @@
           "store_name": "全家便利商店",
           "address": "",
           "note": "熱量14.8大卡，本包裝含10份"
-        },
-        {
-          "id": "family-0533737",
-          "name": "茶葉蛋白",
-          "original_price": 0,
-          "friendly_price": 0,
-          "discount_percent": 0,
-          "image_url": "https://foodsafety.family.com.tw/product_img/003004.0533737.jpg",
-          "stock": "",
-          "category": "小菜、滷味、湯品",
-          "store_name": "全家便利商店",
-          "address": "",
-          "note": "熱量45.2大卡，本包裝含1份"
         },
         {
           "id": "family-0578121",
@@ -10993,19 +10980,6 @@
           "note": "熱量259大卡，本包裝含1份"
         },
         {
-          "id": "family-2491014",
-          "name": "糖醋炸雞",
-          "original_price": 0,
-          "friendly_price": 0,
-          "discount_percent": 0,
-          "image_url": "https://foodsafety.family.com.tw/product_img/003004.2491014.jpg",
-          "stock": "",
-          "category": "冷凍食品",
-          "store_name": "全家便利商店",
-          "address": "",
-          "note": "熱量243.5大卡，本包裝含1份"
-        },
-        {
           "id": "family-2491028",
           "name": "霸王黃金香雞腿",
           "original_price": 0,
@@ -11095,19 +11069,6 @@
           "store_name": "全家便利商店",
           "address": "",
           "note": "熱量248大卡，本包裝含1份"
-        },
-        {
-          "id": "family-2492060",
-          "name": "照燒雞腿肉串",
-          "original_price": 0,
-          "friendly_price": 0,
-          "discount_percent": 0,
-          "image_url": "https://foodsafety.family.com.tw/product_img/003004.2492060.jpg",
-          "stock": "",
-          "category": "冷凍食品",
-          "store_name": "全家便利商店",
-          "address": "",
-          "note": "熱量78.3大卡，本包裝含1份"
         },
         {
           "id": "family-2495018",
@@ -19573,19 +19534,6 @@
           "note": "熱量361大卡，本包裝含1份"
         },
         {
-          "id": "family-1438956",
-          "name": "燕麥脆片-椰香可可風味",
-          "original_price": 0,
-          "friendly_price": 0,
-          "discount_percent": 0,
-          "image_url": "https://foodsafety.family.com.tw/product_img/003004.1438956.jpg",
-          "stock": "",
-          "category": "點心零食",
-          "store_name": "全家便利商店",
-          "address": "",
-          "note": "熱量115.6大卡，本包裝含1份"
-        },
-        {
           "id": "family-1440232",
           "name": "米米花經典湖鹽",
           "original_price": 0,
@@ -20886,6 +20834,32 @@
           "note": "熱量159大卡，本包裝含2份"
         },
         {
+          "id": "family-1638275",
+          "name": "乖乖海苔餅乾—芥末",
+          "original_price": 0,
+          "friendly_price": 0,
+          "discount_percent": 0,
+          "image_url": "https://foodsafety.family.com.tw/product_img/003004.1638275.jpg",
+          "stock": "",
+          "category": "點心零食",
+          "store_name": "全家便利商店",
+          "address": "",
+          "note": "熱量201大卡，本包裝含2份"
+        },
+        {
+          "id": "family-1638289",
+          "name": "乖乖海苔餅乾—麻油",
+          "original_price": 0,
+          "friendly_price": 0,
+          "discount_percent": 0,
+          "image_url": "https://foodsafety.family.com.tw/product_img/003004.1638289.jpg",
+          "stock": "",
+          "category": "點心零食",
+          "store_name": "全家便利商店",
+          "address": "",
+          "note": "熱量196大卡，本包裝含2份"
+        },
+        {
           "id": "family-1638293",
           "name": "可樂果原味好結果組合袋",
           "original_price": 0,
@@ -21053,6 +21027,19 @@
           "store_name": "全家便利商店",
           "address": "",
           "note": "熱量131大卡，本包裝含1份"
+        },
+        {
+          "id": "family-1642258",
+          "name": "春日井—濃厚草莓脆皮軟糖",
+          "original_price": 0,
+          "friendly_price": 0,
+          "discount_percent": 0,
+          "image_url": "https://foodsafety.family.com.tw/product_img/003004.1642258.jpg",
+          "stock": "",
+          "category": "點心零食",
+          "store_name": "全家便利商店",
+          "address": "",
+          "note": "熱量264大卡，本包裝含1份"
         },
         {
           "id": "family-1642280",
